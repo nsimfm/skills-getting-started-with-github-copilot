@@ -25,58 +25,58 @@ activities = {
         "description": "Learn strategies and compete in chess tournaments",
         "schedule": "Fridays, 3:30 PM - 5:00 PM",
         "max_participants": 12,
-        "participants": ["michael@mergington.edu", "daniel@mergington.edu"]
+        "participants": ["michael@cumberland.edu", "daniel@cumberland.edu"]
     },
     "Programming Class": {
         "description": "Learn programming fundamentals and build software projects",
         "schedule": "Tuesdays and Thursdays, 3:30 PM - 4:30 PM",
         "max_participants": 20,
-        "participants": ["emma@mergington.edu", "sophia@mergington.edu"]
+        "participants": ["emma@cumberland.edu", "sophia@cumberland.edu"]
     },
     "Gym Class": {
         "description": "Physical education and sports activities",
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
-        "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+        "participants": ["john@cumberland.edu", "olivia@cumberland.edu"]
     },
     # Sports activities
     "Field Hockey": {
         "description": "Team-based field hockey practice and inter-school matches",
         "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
         "max_participants": 25,
-        "participants": ["kate@mergington.edu", "liam@mergington.edu"]
+        "participants": ["kate@cumberland.edu", "liam@cumberland.edu"]
     },
     "Basketball Club": {
         "description": "Skill development, pickup games, and tournament prep",
         "schedule": "Mondays and Wednesdays, 4:00 PM - 6:00 PM",
         "max_participants": 20,
-        "participants": ["noah@mergington.edu", "ava@mergington.edu"]
+        "participants": ["noah@cumberland.edu", "ava@cumberland.edu"]
     },
     # Artistic activities
     "Drama Club": {
         "description": "Acting workshops, rehearsals, and school productions",
         "schedule": "Wednesdays, 3:30 PM - 5:30 PM",
         "max_participants": 30,
-        "participants": ["isabella@mergington.edu", "lucas@mergington.edu"]
+        "participants": ["isabella@cumberland.edu", "lucas@cumberland.edu"]
     },
     "Photography Club": {
         "description": "Learn photography techniques, editing, and host exhibits",
         "schedule": "Fridays, 3:30 PM - 5:00 PM",
         "max_participants": 15,
-        "participants": ["mia@mergington.edu", "ethan@mergington.edu"]
+        "participants": ["mia@cumberland.edu", "ethan@cumberland.edu"]
     },
     # Intellectual activities
     "Debate Team": {
         "description": "Develop public speaking, research, and argumentation skills",
         "schedule": "Tuesdays, 5:00 PM - 7:00 PM",
         "max_participants": 18,
-        "participants": ["grace@mergington.edu", "alex@mergington.edu"]
+        "participants": ["grace@cumberland.edu", "alex@cumberland.edu"]
     },
     "Math Olympiad": {
         "description": "Advanced problem solving, competition prep, and math club sessions",
         "schedule": "Thursdays, 4:00 PM - 6:00 PM",
         "max_participants": 16,
-        "participants": ["chris@mergington.edu", "harper@mergington.edu"]
+        "participants": ["chris@cumberland.edu", "harper@cumberland.edu"]
     }
 }
 
@@ -104,8 +104,6 @@ def signup_for_activity(activity_name: str, email: str):
     # Validate student is not already signed up 
     if email in activity["participants"]:
         raise HTTPException(status_code=400, detail="Student already signed up for this activity")
-
-
 
     # Add student
     activity["participants"].append(email)
