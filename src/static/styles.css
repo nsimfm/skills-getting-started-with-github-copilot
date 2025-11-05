@@ -74,6 +74,72 @@ section h3 {
   margin-bottom: 8px;
 }
 
+/* Participants list inside activity cards */
+.activity-card .participants {
+  margin-top: 12px;
+  padding: 10px;
+  background: linear-gradient(180deg, rgba(250,250,255,0.8), rgba(245,248,255,0.6));
+  border: 1px solid rgba(26,35,126,0.06);
+  border-radius: 6px;
+}
+
+.activity-card .participants h5 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #1a237e;
+}
+
+/* make bullets subtle and aligned with avatars */
+.activity-card .participants ul {
+  list-style: disc;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.activity-card .participants li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* small circular avatar (initials or image) */
+.activity-card .participant-avatar {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, #3949ab 0%, #1a237e 100%);
+  box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+}
+
+/* empty state */
+.activity-card .participants .participants-empty {
+  list-style: none;
+  font-style: italic;
+  color: #777;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* ensure small screens look tidy */
+@media (max-width: 480px) {
+  .activity-card .participant-avatar {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    font-size: 11px;
+  }
+}
+
 .form-group {
   margin-bottom: 15px;
 }
